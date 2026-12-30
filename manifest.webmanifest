@@ -1,0 +1,23 @@
+{
+  "name": "Diário Fit — treinos e alimentação",
+  "short_name": "Diário Fit",
+  "description": "Registro de treinos (musculação, corrida, natação e mais) e alimentação com a tabela TACO.",
+  "lang": "pt-BR",
+  "id": "./",
+  "start_url": "./#/hoje",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0b0b",
+  "theme_color": "#257de0",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Treino de musculação", "short_name": "Musculação", "url": "./#/treino/novo/musculacao", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Registrar corrida", "short_name": "Corrida", "url": "./#/treino/novo/corrida", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Adicionar alimento", "short_name": "Alimento", "url": "./#/comida/adicionar", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
