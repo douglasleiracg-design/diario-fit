@@ -8,14 +8,14 @@ App para registrar treinos (musculação, corrida, natação, ciclismo, caminhad
 
 ---
 
-## Passo 1 — Publicar o app na internet (uma vez só, grátis)
+## Passo 1 — Publicar o app na internet ✅ feito
 
-O app precisa de um endereço `https://` para ser instalado no celular. Vamos usar o **GitHub Pages**, que é gratuito.
+O app está publicado no **GitHub Pages** (gratuito):
 
-1. Crie uma conta em **https://github.com/signup** (leva 2 minutos).
-2. Avise o Claude: ele envia os arquivos e liga o GitHub Pages para você.
-   *(Se preferir fazer à mão: crie um repositório público chamado `diario-fit`, use "Add file → Upload files" para enviar o conteúdo desta pasta e, em Settings → Pages, escolha a branch `main` e a pasta `/ (root)`.)*
-3. O app ficará em: `https://SEU-USUARIO.github.io/diario-fit/`
+**https://douglasleiracg-design.github.io/diario-fit/**
+
+- Código: https://github.com/douglasleiracg-design/diario-fit
+- Esta pasta é o repositório. Para publicar uma nova versão: aumente `VERSION` em `sw.js`, faça o commit e `git push`. O site atualiza em cerca de 1 minuto.
 
 > O repositório público contém só o código do app. **Seus dados não ficam lá**: ficam no celular e no seu Google Drive.
 
@@ -42,8 +42,8 @@ Isso é feito **uma vez** no Google Cloud (gratuito). Use a mesma conta Google d
 4. Em **Público-alvo**, na seção **Usuários de teste**, adicione o **seu Gmail**.
 5. Em **Clientes** → **Criar cliente**:
    - Tipo de aplicativo: **Aplicativo da Web**
-   - Origens JavaScript autorizadas: `https://SEU-USUARIO.github.io`
-   - URIs de redirecionamento autorizados: `https://SEU-USUARIO.github.io/diario-fit/`
+   - Origens JavaScript autorizadas: `https://douglasleiracg-design.github.io`
+   - URIs de redirecionamento autorizados: `https://douglasleiracg-design.github.io/diario-fit/`
    - Clique em **Criar** e copie o **ID do cliente** (termina em `.apps.googleusercontent.com`).
 6. Mande o ID para o Claude, que coloca no app (assim você não precisa digitar em cada aparelho). Ou cole em **Ajustes → Google Drive** no app.
 7. No app: **Ajustes → Conectar ao Google Drive**. O Google vai avisar que **"o app não foi verificado"**: é normal, porque o app é seu. Toque em **Continuar** e permita o acesso.
