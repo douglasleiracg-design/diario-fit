@@ -1,6 +1,6 @@
 // Service worker: guarda o app no aparelho para funcionar sem internet.
 // Ao publicar uma nova versão, aumente o número em VERSION.
-const VERSION = 'diariofit-v3';
+const VERSION = 'diariofit-v4';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'js/app.js', 'js/config.js', 'js/util.js', 'js/store.js', 'js/ui.js', 'js/foods.js', 'js/exercises.js', 'js/sync.js',
